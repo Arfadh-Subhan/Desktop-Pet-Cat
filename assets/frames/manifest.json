@@ -1,0 +1,105 @@
+{
+ "idle": {
+  "frames": [
+   "idle/idle_0.png",
+   "idle/idle_1.png",
+   "idle/idle_2.png",
+   "idle/idle_3.png",
+   "idle/idle_4.png",
+   "idle/idle_5.png"
+  ],
+  "size": [
+   148,
+   165
+  ]
+ },
+ "walk": {
+  "frames": [
+   "walk/walk_0.png",
+   "walk/walk_1.png",
+   "walk/walk_2.png",
+   "walk/walk_3.png",
+   "walk/walk_4.png"
+  ],
+  "size": [
+   116,
+   123
+  ]
+ },
+ "run": {
+  "frames": [
+   "run/run_0.png",
+   "run/run_1.png",
+   "run/run_2.png",
+   "run/run_3.png",
+   "run/run_4.png"
+  ],
+  "size": [
+   130,
+   110
+  ]
+ },
+ "sit": {
+  "frames": [
+   "sit/sit_0.png",
+   "sit/sit_1.png",
+   "sit/sit_2.png",
+   "sit/sit_3.png"
+  ],
+  "size": [
+   90,
+   157
+  ]
+ },
+ "sleep": {
+  "frames": [
+   "sleep/sleep_0.png",
+   "sleep/sleep_1.png",
+   "sleep/sleep_2.png",
+   "sleep/sleep_3.png"
+  ],
+  "size": [
+   118,
+   90
+  ]
+ },
+ "jump": {
+  "frames": [
+   "jump/jump_0.png",
+   "jump/jump_1.png",
+   "jump/jump_2.png",
+   "jump/jump_3.png",
+   "jump/jump_4.png"
+  ],
+  "size": [
+   114,
+   123
+  ]
+ },
+ "play": {
+  "frames": [
+   "play/play_0.png",
+   "play/play_1.png",
+   "play/play_2.png",
+   "play/play_3.png",
+   "play/play_4.png"
+  ],
+  "size": [
+   170,
+   155
+  ]
+ },
+ "stretch": {
+  "frames": [
+   "stretch/stretch_0.png",
+   "stretch/stretch_1.png",
+   "stretch/stretch_2.png",
+   "stretch/stretch_3.png",
+   "stretch/stretch_4.png"
+  ],
+  "size": [
+   130,
+   163
+  ]
+ }
+}
